@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-protest-deadline-hero-en-dark.webp">
-  <img src="docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="Imagen de dsh-protest-deadline: a la izquierda el nombre y las frases de valor; a la derecha un registro de impugnaciones y denuncias cuya fila 1 tiene una respuesta del 2026-03-20 posterior al plazo que el propio registro declara (2026-03-09, 11 días de diferencia) y una denuncia del 2026-03-12 anterior a esa respuesta; debajo, las diferencias PD-003 y PD-004 y la omisión PD-005, con la conclusión en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="Imagen de dsh-protest-deadline: a la izquierda el nombre y las frases de valor; a la derecha un registro de impugnaciones y denuncias cuya fila 1 tiene una respuesta del 2026-03-20 posterior al plazo que el propio registro declara (2026-03-09, 11 días de diferencia) y una denuncia del 2026-03-12 anterior a esa respuesta; debajo, las diferencias PD-003 y PD-004 y la omisión PD-005, con la conclusión en manos del revisor">
 </picture>
 
 # dsh-protest-deadline
@@ -47,11 +47,11 @@ No decide si la impugnación se presentó dentro del plazo legal, si debe admiti
 - **Qué recibe**: una lista de «qué fila, qué columna, qué falta y cómo corregirlo»; toda comprobación que no pudo ejecutarse aparece en `skipped` con su motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-protest-deadline-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-protest-deadline-flow-v5-light.svg" width="100%" alt="Estructura de dsh-protest-deadline: sobre la cadena de fechas de un registro, tres corchetes marcan PD-002 presentación ≤ respuesta, PD-003 presentación ≤ respuesta ≤ plazo del registro y PD-004 respuesta ≤ denuncia (PD-004 no se cumple: la denuncia es 5 días anterior); PD-001/005/006/007 se agrupan aparte; issues[] y skipped[] llegan al revisor y la conclusión no está en el informe">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-flow-v5-light.svg" width="100%" alt="Estructura de dsh-protest-deadline: sobre la cadena de fechas de un registro, tres corchetes marcan PD-002 presentación ≤ respuesta, PD-003 presentación ≤ respuesta ≤ plazo del registro y PD-004 respuesta ≤ denuncia (PD-004 no se cumple: la denuncia es 5 días anterior); PD-001/005/006/007 se agrupan aparte; issues[] y skipped[] llegan al revisor y la conclusión no está en el informe">
 </picture>
 
-![dsh-protest-deadline: ejecución real de terminal](docs/assets/dsh-protest-deadline-demo.gif)
+![dsh-protest-deadline: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-protest-deadline-hero-en-dark.webp">
-  <img src="docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="dsh-protest-deadline चित्र: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर एक आपत्ति-और-शिकायत रजिस्टर जिसकी पंक्ति 1 में 2026-03-20 की प्रतिक्रिया रजिस्टर में लिखी 2026-03-09 की समय-सीमा से 11 दिन का अंतर रखती है और 2026-03-12 की शिकायत उस प्रतिक्रिया से पहले है; नीचे PD-003 और PD-004 के अंतर तथा PD-005 की चूक, निर्णय समीक्षक के पास">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="dsh-protest-deadline चित्र: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर एक आपत्ति-और-शिकायत रजिस्टर जिसकी पंक्ति 1 में 2026-03-20 की प्रतिक्रिया रजिस्टर में लिखी 2026-03-09 की समय-सीमा से 11 दिन का अंतर रखती है और 2026-03-12 की शिकायत उस प्रतिक्रिया से पहले है; नीचे PD-003 और PD-004 के अंतर तथा PD-005 की चूक, निर्णय समीक्षक के पास">
 </picture>
 
 # dsh-protest-deadline
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-protest-deadline
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कम है, कैसे सुधारें» की सूची; जो जाँच नहीं चल सकी, वह कारण के साथ `skipped` में दर्ज होती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-protest-deadline-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-protest-deadline-flow-v5-light.svg" width="100%" alt="dsh-protest-deadline संरचना: एक रजिस्टर की तिथि-शृंखला पर तीन कोष्ठक PD-002 प्रस्तुति ≤ प्रतिक्रिया, PD-003 प्रस्तुति ≤ प्रतिक्रिया ≤ रजिस्टर की समय-सीमा और PD-004 प्रतिक्रिया ≤ शिकायत दर्शाते हैं (PD-004 लागू नहीं: शिकायत 5 दिन पहले); PD-001/005/006/007 अलग पट्टी में; issues[] और skipped[] दोनों समीक्षक तक जाते हैं और निष्कर्ष रिपोर्ट में नहीं है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-flow-v5-light.svg" width="100%" alt="dsh-protest-deadline संरचना: एक रजिस्टर की तिथि-शृंखला पर तीन कोष्ठक PD-002 प्रस्तुति ≤ प्रतिक्रिया, PD-003 प्रस्तुति ≤ प्रतिक्रिया ≤ रजिस्टर की समय-सीमा और PD-004 प्रतिक्रिया ≤ शिकायत दर्शाते हैं (PD-004 लागू नहीं: शिकायत 5 दिन पहले); PD-001/005/006/007 अलग पट्टी में; issues[] और skipped[] दोनों समीक्षक तक जाते हैं और निष्कर्ष रिपोर्ट में नहीं है">
 </picture>
 
-![dsh-protest-deadline का असली टर्मिनल रन](docs/assets/dsh-protest-deadline-demo.gif)
+![dsh-protest-deadline का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 
