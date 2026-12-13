@@ -51,9 +51,9 @@ No decide si la impugnación se presentó dentro del plazo legal, si debe admiti
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-flow-v5-light.svg" width="100%" alt="Estructura de dsh-protest-deadline: sobre la cadena de fechas de un registro, tres corchetes marcan PD-002 presentación ≤ respuesta, PD-003 presentación ≤ respuesta ≤ plazo del registro y PD-004 respuesta ≤ denuncia (PD-004 no se cumple: la denuncia es 5 días anterior); PD-001/005/006/007 se agrupan aparte; issues[] y skipped[] llegan al revisor y la conclusión no está en el informe">
 </picture>
 
-![dsh-protest-deadline: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
+![dsh-protest-deadline: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 

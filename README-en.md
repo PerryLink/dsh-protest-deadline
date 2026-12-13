@@ -7,7 +7,7 @@
 
 # dsh-protest-deadline
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer.**
 
@@ -126,9 +126,9 @@ Search "Tender Compliance Suite" in WorkBuddy / Coze (the full set; this check i
 
 ### Examples
 
-![dsh-protest-deadline: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
+![dsh-protest-deadline: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real entry points; install once, then call one. The first row below is the detailed walkthrough and the rest are short cases.
 

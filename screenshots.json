@@ -3,12 +3,14 @@
     "path": "docs/assets/dsh-protest-deadline-hero.png",
     "kind": "hero",
     "alt": "dsh-protest-deadline terminal output",
-    "caption": "Real dsh-protest-deadline checker output; 31 tests passed."
+    "caption": "Illustrative mockup: rendered from dsh-protest-deadline checker output; 31 tests passed.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-protest-deadline-demo.gif",
     "kind": "demo",
     "alt": "Animated dsh-protest-deadline terminal session",
-    "caption": "The same run, assembled line by line."
+    "caption": "Illustrative mockup: The same run, assembled line by line.",
+    "illustrative": true
   }
 ]
