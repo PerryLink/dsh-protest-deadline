@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-zh-light.webp" width="100%" alt="dsh-protest-deadline 配图：左列是插件名与价值句；右侧是一份质疑与投诉台账，第 1 行的实际答复 2026-03-20 越过台账自填的答复期限 2026-03-09（相差 11 天），投诉日期 2026-03-12 又早于该答复；下方是 PD-003、PD-004 两条差异与 PD-005 未执行，结论留给复核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png" width="100%" alt="dsh-protest-deadline 真实工具结果卡片：DeepSeek Harness Web UI 中 protest_deadline 工具调用展开后的输入参数与工具真实返回的质疑与投诉期限核对报告（统计：错误 0 · 提示 1 · 参考 0；PD-001 第 1 行 raisedAt、replyAt 都为空，引《政府采购质疑和投诉办法》财政部令第94号第十条与第十三条；另有 1 项检查未执行）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>protest_deadline</code> 工具结果的真实渲染——质疑与投诉期限核对报告（统计：错误 0 · 提示 1 · 参考 0；PD-001 第 1 行 raisedAt、replyAt 都为空，引《政府采购质疑和投诉办法》财政部令第94号第十条与第十三条；另有 1 项检查未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-protest-deadline
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把质疑与投诉台账里填漏的日期、对不上的先后、超出你自填期限的答复，逐条列成「哪一行、哪一栏、差什么」的清单。**
 
@@ -353,6 +352,8 @@ pnpm pack                                           # 发布 tarball
 node samples/quickstart/run.mjs --json
 # => {"tool":"protest_deadline","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的深浅双版。
 

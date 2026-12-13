@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="dsh-protest-deadline चित्र: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर एक आपत्ति-और-शिकायत रजिस्टर जिसकी पंक्ति 1 में 2026-03-20 की प्रतिक्रिया रजिस्टर में लिखी 2026-03-09 की समय-सीमा से 11 दिन का अंतर रखती है और 2026-03-12 की शिकायत उस प्रतिक्रिया से पहले है; नीचे PD-003 और PD-004 के अंतर तथा PD-005 की चूक, निर्णय समीक्षक के पास">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png" width="100%" alt="dsh-protest-deadline का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में protest_deadline कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आपत्ति-और-शिकायत समय-सीमा जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; PD-001 पंक्ति 1 में raisedAt और replyAt दोनों खाली हैं, वित्त मंत्रालय के आदेश संख्या 94 के अनुच्छेद 10 और 13 के अनुसार; 1 और जाँच नहीं चली)">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>protest_deadline</code> टूल-परिणाम का Web UI रेंडर — आपत्ति-और-शिकायत समय-सीमा जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; PD-001 पंक्ति 1 में raisedAt और replyAt दोनों खाली हैं, वित्त मंत्रालय के आदेश संख्या 94 के अनुच्छेद 10 और 13 के अनुसार; 1 और जाँच नहीं चली)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-protest-deadline
+
+वर्तमान संस्करण `0.2.20`।
 
 **आपत्ति-और-शिकायत रजिस्टर में छूटी तिथियों और बेक्रम तिथियों को «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कम है» की सूची में बदलें — अंतिम निर्णय समीक्षक के पास रहता है।**
 
@@ -351,6 +352,8 @@ pnpm pack                                           # प्रकाशित t
 node samples/quickstart/run.mjs --json
 # => {"tool":"protest_deadline","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में और स्क्रीनशॉट `docs/assets/quickstart.png` में है। README चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से क्रमादेशित रूप से बनते हैं और स्क्रिप्ट दोबारा चलाई जा सकती है; पुराना एकल-संस्करण प्रवाह आरेख और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में रहते हैं, जबकि README केवल नए हल्के/गहरे युग्म का संदर्भ देते हैं।
 

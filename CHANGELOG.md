@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.20] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `protest_deadline` output on `samples/quickstart/input/PD-001-unsafe.json` (1 warning: PD-001 row 1 has both raisedAt and replyAt empty, cited to Articles 10 and 13 of MOF Order No. 94; 1 check skipped). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. `package.json#files` ships the new png. The Spanish, Portuguese and Hindi READMEs also gain the current-version line they lacked; all five README version lines are synced to 0.2.20. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.19] - 2026-12-13
 
 ### Changed

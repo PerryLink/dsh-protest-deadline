@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="Imagen de dsh-protest-deadline: a la izquierda el nombre y las frases de valor; a la derecha un registro de impugnaciones y denuncias cuya fila 1 tiene una respuesta del 2026-03-20 posterior al plazo que el propio registro declara (2026-03-09, 11 días de diferencia) y una denuncia del 2026-03-12 anterior a esa respuesta; debajo, las diferencias PD-003 y PD-004 y la omisión PD-005, con la conclusión en manos del revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-protest-deadline: la llamada protest_deadline expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de comprobación de plazos de impugnación y denuncia (totales: 0 errores · 1 aviso · 0 referencias; PD-001 fila 1 tiene raisedAt y replyAt vacíos, citado a los artículos 10 y 13 de la Orden n.º 94 del Ministerio de Hacienda; 1 comprobación más no se ejecutó)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>protest_deadline</code> — informe de comprobación de plazos de impugnación y denuncia (totales: 0 errores · 1 aviso · 0 referencias; PD-001 fila 1 tiene raisedAt y replyAt vacíos, citado a los artículos 10 y 13 de la Orden n.º 94 del Ministerio de Hacienda; 1 comprobación más no se ejecutó). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-protest-deadline
+
+Versión actual `0.2.20`.
 
 **Convierta los huecos y las fechas desordenadas de un registro de impugnaciones y denuncias en una lista fila por fila de lo que falta — el veredicto se queda con el revisor.**
 
@@ -351,6 +352,8 @@ El complemento es **de solo datos**: `src/model.ts` declara la forma de la tabla
 node samples/quickstart/run.mjs --json
 # => {"tool":"protest_deadline","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 La entrada de la muestra está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. Las imágenes de los README las genera programáticamente [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) y el script puede ejecutarse de nuevo; el antiguo diagrama de flujo de una sola variante y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo par claro/oscuro.
 

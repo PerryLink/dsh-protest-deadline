@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-hero-en-light.webp" width="100%" alt="dsh-protest-deadline hero: the plugin name and value lines on the left; on the right a query-and-complaint register whose row 1 has a reply on 2026-03-20 past the register's own deadline of 2026-03-09 (11 days apart) and a complaint on 2026-03-12 before that reply; below, the PD-003 and PD-004 differences and the PD-005 skip, with the verdict left to the reviewer">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-protest-deadline/main/docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png" width="100%" alt="dsh-protest-deadline real tool-result card: the protest_deadline call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real protest/complaint deadline check report (totals: 0 errors · 1 warning · 0 references; PD-001 row 1 has both raisedAt and replyAt empty, cited to Articles 10 and 13 of MOF Order No. 94; 1 further check was not run)">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>protest_deadline</code> tool result — protest/complaint deadline check report (totals: 0 errors · 1 warning · 0 references; PD-001 row 1 has both raisedAt and replyAt empty, cited to Articles 10 and 13 of MOF Order No. 94; 1 further check was not run). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-protest-deadline
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer.**
 
@@ -353,6 +352,8 @@ The plugin is **data-only**: `src/model.ts` declares the table shape, the shared
 node samples/quickstart/run.mjs --json
 # => {"tool":"protest_deadline","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The sample input lives in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and a screenshot in `docs/assets/quickstart.png`. The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and the script can be re-run; the old single-skin flow diagram and demo images stay in `docs/assets/` for external links, while the READMEs reference only the new light/dark pair.
 

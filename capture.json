@@ -16,5 +16,46 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T13:20:25.974Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-protest-deadline-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-q/toolview-protest-deadline-20261213/session.v4.jsonl",
+      "tool": "protest_deadline",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-q/spec-dsh-protest-deadline.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-q/scripts/capture-real-q.mjs <token-url-file> toolview-protest-deadline-20261213 protest_deadline docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"protest_deadline\"]",
+        "card_state_ok": "[data-tool=\"protest_deadline\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"protest_deadline\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"protest_deadline\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"protest_deadline\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-protest-deadline 检查结果\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"`PD-001` [第1行 · 字段 raisedAt] 第 1 行 raisedAt、replyAt 都为空\"",
+        "output quotes 《政府采购质疑和投诉办法》（财政部令第94号 and contains the 未执行的检查 section",
+        "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+      ],
+      "image_sha256": "b11b620266e55bf502c477ac27c595d9a9024f5753cf0d74c0a7e4e799072cdd",
+      "image_bytes": 103397,
+      "alt": "dsh-protest-deadline real tool-result card: the protest_deadline call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real protest/complaint deadline check report (totals: 0 errors · 1 warning · 0 references; PD-001 row 1 has both raisedAt and replyAt empty, cited to Articles 10 and 13 of MOF Order No. 94; 1 further check was not run)",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the protest_deadline tool result from a fixture session built with the plugin's real output on samples/quickstart/input/PD-001-unsafe.json (1 warning: PD-001 row 1 has both raisedAt and replyAt empty, cited to Articles 10 and 13 of MOF Order No. 94; 1 check skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png"
 }
