@@ -6,7 +6,7 @@
 
 # dsh-protest-deadline
 
-Versión actual `0.2.20`.
+Versión actual `0.2.21`.
 
 **Convierta los huecos y las fechas desordenadas de un registro de impugnaciones y denuncias en una lista fila por fila de lo que falta — el veredicto se queda con el revisor.**
 

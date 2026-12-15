@@ -6,7 +6,7 @@
 
 # dsh-protest-deadline
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer.**
 
