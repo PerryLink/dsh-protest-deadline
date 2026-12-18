@@ -6,13 +6,13 @@
 
 # dsh-protest-deadline
 
-Versão atual `0.2.21`.
+Versão atual `0.2.22`.
 
 **Transforme as falhas e as datas fora de ordem de um registo de impugnações e denúncias numa lista, linha a linha, do que falta — o veredicto fica com o revisor.**
 
 Extensão de verificação só de dados para o DeepSeek Harness: lê um registo de impugnações e denúncias (o cabeçalho do projeto mais uma linha por impugnação), aplica o pacote de regras versionado que traz (PD-001..PD-007) e lista apenas as diferenças que consegue apontar dentro do registo — nunca um veredicto de conformidade, nunca uma atribuição de responsabilidade.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 

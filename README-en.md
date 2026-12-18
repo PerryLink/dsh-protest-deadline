@@ -6,13 +6,13 @@
 
 # dsh-protest-deadline
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer.**
 
 A data-only checker plugin for DeepSeek Harness: it reads one query-and-complaint register (the project header plus one row per query), applies the versioned rule pack it ships (PD-001..PD-007), and lists only the differences it can point to inside the register — never a compliance verdict, never a liability finding.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
