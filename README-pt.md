@@ -6,7 +6,7 @@
 
 # dsh-protest-deadline
 
-Versão atual `0.2.22`.
+Versão atual `0.2.23`.
 
 **Transforme as falhas e as datas fora de ordem de um registo de impugnações e denúncias numa lista, linha a linha, do que falta — o veredicto fica com o revisor.**
 
