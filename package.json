@@ -1,6 +1,6 @@
 {
   "name": "dsh-protest-deadline",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "DeepSeek Harness 政府采购质疑与投诉期限离线核对插件，依据财政部令第 94 号校验质疑、答复与投诉日期顺序及台账自洽",
   "type": "module",
   "main": "lib/index.mjs",
