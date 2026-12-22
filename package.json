@@ -1,7 +1,7 @@
 {
   "name": "dsh-protest-deadline",
   "version": "0.2.24",
-  "description": "质疑与投诉期限核对（按公开的政府采购质疑投诉规定核对期限与台账自洽，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness 政府采购质疑与投诉期限离线核对插件，依据财政部令第 94 号校验质疑、答复与投诉日期顺序及台账自洽",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-protest-deadline-tool-card-2026-12-13.png",
     "samples",
@@ -63,11 +64,12 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
     "cordis",
-    "protest",
-    "deadline"
+    "government-procurement",
+    "protest-deadline",
+    "compliance",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
