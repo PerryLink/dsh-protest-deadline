@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-protest-deadline
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/PD-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在对话中运行自带样例（`samples/quickstart/input/PD-001-unsafe.json`），或在仓库根目录执行本地脚本：
 
 ```bash
@@ -35,6 +42,8 @@ node samples/quickstart/run.mjs --json
 ```
 
 样例核对预期输出 `1 issue(s) — error 0, warn 1, info 0` 与 `skipped: 1`。
+
+**首跑对话示例**：*「用 `dsh-protest-deadline` 核验 `samples/quickstart/input/PD-001-unsafe.json`，检查质疑提出日、答复日与自填截止期的先后逻辑。」*
 
 ![快速上手运行结果截图](docs/assets/quickstart.png)
 
