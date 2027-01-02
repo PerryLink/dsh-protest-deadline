@@ -1,10 +1,25 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = process.cwd();
-const FILES = ['README.md', 'README-en.md'];
-const INSTALL_COMMAND = 'dsh plugin --profile <name> add dsh-protest-deadline';
-const CONFIG_HEADING_RE = /^##\s+(?:Configuration|配置|Configuración|Configuração|कॉन्फ़िगरेशन)\s*$/u;
+const FILES = [
+  'README.md',
+  'README-zh-TW.md',
+  'README-en.md',
+  'README-ja.md',
+  'README-ko.md',
+  'README-hi.md',
+  'README-es.md',
+  'README-pt.md',
+  'README-fr.md',
+  'README-de.md',
+  'README-ru.md',
+];
+const INSTALL_COMMANDS = ['dsh plugin --profile <name> add dsh-protest-deadline'];
+const CANONICAL_SWITCHER =
+  '[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)';
+const CONFIG_HEADING_RE =
+  /^##\s+(?:Configuration|配置|設定|구성|कॉन्फ़िगरेशन|Configuración|Configuração|Konfiguration|Конфигурация)\s*$/u;
 const HEADER_CELLS = new Set([
   'Key', 'Flag', 'Option', 'Name', 'Setting', 'Field',
   '键', '配置键', '配置项', '参数', '选项', '字段',
@@ -41,7 +56,6 @@ function extractConfigKeys(markdown) {
   }
   if (tableKeys.length > 0) return [...new Set(tableKeys)];
 
-  // Fallback for prose-only Configuration sections: extract camelCase backtick keys outside code fences
   const proseKeys = [];
   let inFence = false;
   for (const rawLine of section) {
@@ -65,16 +79,28 @@ const baselineKeys = extractConfigKeys(baseline);
 let failed = false;
 
 for (const file of FILES) {
-  const content = readFileSync(join(root, file), 'utf8');
+  const fullPath = join(root, file);
+  if (!existsSync(fullPath)) {
+    console.error(`[FAIL] ${file}: missing file`);
+    failed = true;
+    continue;
+  }
+  const content = readFileSync(fullPath, 'utf8');
   const headings = extractHeadings(content);
 
   if (headings.length !== baselineHeadings.length) {
     console.error(`[FAIL] ${file}: expected ${baselineHeadings.length} h2 sections, got ${headings.length}`);
     failed = true;
   }
-  if (!content.includes(INSTALL_COMMAND)) {
-    console.error(`[FAIL] ${file}: missing install command "${INSTALL_COMMAND}"`);
+  if (!content.includes(CANONICAL_SWITCHER)) {
+    console.error(`[FAIL] ${file}: missing canonical 11-language switcher`);
     failed = true;
+  }
+  for (const cmd of INSTALL_COMMANDS) {
+    if (!content.includes(cmd)) {
+      console.error(`[FAIL] ${file}: missing install command "${cmd}"`);
+      failed = true;
+    }
   }
   for (const key of baselineKeys) {
     if (!content.includes(`\`${key}\``)) {
@@ -88,4 +114,6 @@ if (failed) {
   process.exit(1);
 }
 
-console.log(`README sync OK across ${FILES.length} files (${baselineHeadings.length} sections, ${baselineKeys.length} config keys).`);
+console.log(
+  `readme-sync: all ${FILES.length} READMEs share ${baselineHeadings.length} sections, ${INSTALL_COMMANDS.length} install command(s), canonical 11-language switcher, and ${baselineKeys.length} config keys.`,
+);

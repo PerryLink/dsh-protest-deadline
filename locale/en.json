@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Protest deadline check",
-    "description": "Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer."
+    "description": "Turn the gaps and out-of-order dates in a query-and-complaint register into a row-by-row list of what is missing — the verdict stays with the reviewer.",
+    "detail": "docs/MARKET-en.md"
   }
 }
